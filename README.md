@@ -20,7 +20,7 @@ A MySQL project focused on creating and executing stored procedures to reuse SQL
 
 ## 🗄 Query
 <img width="854" height="689" alt="Screenshot 2026-12-26 at 10 09 38 AM" src="https://github.com/user-attachments/assets/88b41e91-45ba-46ad-bb32-c15773192587" />
-<img width="1111" height="741" alt="Screenshot 2026-12-26 at 10 10 31 AM" src="https://github.com/user-attachments/assets/5d5cebaa-9b8a-4b85-b2b7-08765ffaeca9" />
+<img width="1408" height="881" alt="Screenshot 2026-12-26 at 1 56 31 PM" src="https://github.com/user-attachments/assets/10375285-cd92-4147-9f91-04a506c6ff17" />
 <img width="1135" height="774" alt="Screenshot 2026-12-26 at 10 10 50 AM" src="https://github.com/user-attachments/assets/4c84e169-cef8-4c2d-96cc-1d101aec8d3f" />
 
 ## 🎯 Project Goal
